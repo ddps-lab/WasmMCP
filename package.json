@@ -1,0 +1,16 @@
+{
+  "name": "wasm-mcp-servers",
+  "version": "0.1.0",
+  "description": "Node.js MCP server dependencies for WasmMCP",
+  "private": true,
+  "scripts": {
+    "install:global": "npm install -g @modelcontextprotocol/server-filesystem@2025.11.25 @modelcontextprotocol/server-sequential-thinking@2025.3.20"
+  },
+  "peerDependencies": {
+    "@modelcontextprotocol/server-filesystem": "2025.11.25",
+    "@modelcontextprotocol/server-sequential-thinking": "2025.3.20"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

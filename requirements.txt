@@ -1,0 +1,19 @@
+# Common (all Python MCP servers)
+fastmcp>=2.0.0
+httpx>=0.27.0
+pydantic>=2.0.0
+
+# fetch_server
+markdownify>=0.11.0
+beautifulsoup4>=4.12.0
+
+# summarize_server
+openai>=1.0.0
+
+# image_resize_server
+Pillow>=10.0.0
+imagehash>=4.3.0
+
+# Official MCP servers (stdio → HTTP via mcp-proxy)
+mcp-server-git>=0.6.0
+mcp-server-time>=0.6.0
