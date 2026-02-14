@@ -99,16 +99,14 @@ wasm-mcp/
 │   ├── native-server/           # Python server Dockerfiles
 │   └── registry/                # Container registry setup
 │
-├── deploy/                      # Deployment scripts
-│   ├── push-to-ecr.sh           # AWS ECR deployment
-│   ├── push-to-registry.sh      # Private registry deployment
-│   ├── push-wasm-images.sh      # WASM image deployment
-│   └── cleanup-ecr.sh           # ECR cleanup
-│
 ├── scripts/
 │   ├── build_all.sh             # Build all servers
 │   ├── build_server.sh          # Build single server
 │   └── run_server.sh            # Run server
+│   ├── push-to-ecr.sh           # AWS ECR deployment
+│   ├── push-to-registry.sh      # Private registry deployment
+│   ├── push-wasm-images.sh      # WASM image deployment
+│   └── cleanup-ecr.sh           # ECR cleanup
 │
 └── tests/
     ├── compare_*.py             # Comparison tests vs Python implementations
@@ -276,16 +274,16 @@ docker build -f docker/native-server/Dockerfile.time -t python-mcp-time:latest .
 
 ```bash
 # Deploy to AWS ECR
-./deploy/push-to-ecr.sh <registry-domain>
+./scripts/push-to-ecr.sh <registry-domain>
 
 # Deploy to private registry
-./deploy/push-to-registry.sh <registry-domain>
+./scripts/push-to-registry.sh <registry-domain>
 
 # Deploy WASM images
-./deploy/push-wasm-images.sh <registry-domain>
+./scripts/push-wasm-images.sh <registry-domain>
 
 # Cleanup ECR
-./deploy/cleanup-ecr.sh <registry-domain>
+./scripts/cleanup-ecr.sh <registry-domain>
 ```
 
 ### Private Container Registry
