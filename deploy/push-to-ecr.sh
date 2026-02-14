@@ -24,8 +24,6 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_ROOT="$(dirname "${SCRIPT_DIR}")"
 
 # Image names
-# Note: edge-subagent and cloud-subagent use the same image,
-# differentiated by LOCATION env var at runtime
 IMAGES=(
     # Custom FastMCP servers
     "edgeagent-mcp-fetch"
@@ -38,8 +36,6 @@ IMAGES=(
     "edgeagent-mcp-time"
     "edgeagent-mcp-sequentialthinking"
     "edgeagent-mcp-git"
-    # SubAgent
-    "edgeagent-subagent"  # Single image, LOCATION=EDGE|CLOUD at runtime
 )
 
 echo "========================================"
@@ -94,12 +90,6 @@ if [ "${SKIP_BUILD}" != "1" ]; then
         "${PROJECT_ROOT}"
     docker build -t edgeagent-mcp-git:latest \
         -f "${PROJECT_ROOT}/docker/mcp-official/Dockerfile.git" \
-        "${PROJECT_ROOT}"
-
-    # Build subagent
-    echo "  Building subagent..."
-    docker build -t edgeagent-subagent:latest \
-        -f "${PROJECT_ROOT}/docker/subagent/Dockerfile" \
         "${PROJECT_ROOT}"
 
     echo "  All images built successfully!"

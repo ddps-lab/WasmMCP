@@ -34,7 +34,6 @@ else
 fi
 
 # Image names (local -> remote mapping)
-# Note: SubAgent uses single image, LOCATION env var determines behavior
 declare -A IMAGES=(
     # Custom FastMCP servers
     ["edgeagent-mcp-fetch"]="mcp-fetch"
@@ -47,8 +46,6 @@ declare -A IMAGES=(
     ["edgeagent-mcp-time"]="mcp-time"
     ["edgeagent-mcp-sequentialthinking"]="mcp-sequentialthinking"
     ["edgeagent-mcp-git"]="mcp-git"
-    # SubAgent
-    ["edgeagent-subagent"]="subagent"  # LOCATION=EDGE|CLOUD at runtime
 )
 
 echo "========================================"

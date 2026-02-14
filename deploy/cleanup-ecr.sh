@@ -23,7 +23,6 @@ REPOS=(
     "edgeagent-mcp-summarize"
     "edgeagent-mcp-data-aggregate"
     "edgeagent-mcp-image-resize"
-    "edgeagent-subagent"
 )
 
 echo "========================================"
