@@ -2,17 +2,17 @@
 # Setup HTTPS for existing Docker Registry using Let's Encrypt
 #
 # Prerequisites:
-#   - Domain (srv2.ddps.cloud) pointing to this server
+#   - Domain pointing to this server
 #   - Port 80 open for ACME challenge
 #   - Existing registry running on port 5000
 #
 # Usage:
-#   ./setup-https-registry.sh srv2.ddps.cloud your@email.com
+#   ./setup-https-registry.sh <domain> <email>
 
 set -e
 
-DOMAIN="${1:-srv2.ddps.cloud}"
-EMAIL="${2:-admin@ddps.cloud}"
+DOMAIN="${1:?Usage: $0 <domain> <email>}"
+EMAIL="${2:?Usage: $0 <domain> <email>}"
 
 echo "========================================"
 echo "HTTPS Registry Setup with Let's Encrypt"

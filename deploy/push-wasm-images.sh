@@ -4,7 +4,7 @@
 
 set -e
 
-REGISTRY="srv2.ddps.cloud/wasm-mcp"
+REGISTRY="${WASM_REGISTRY:?Set WASM_REGISTRY environment variable}"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 WASM_DIR="$SCRIPT_DIR/../wasm_mcp/target/wasm32-wasip2/release"
 

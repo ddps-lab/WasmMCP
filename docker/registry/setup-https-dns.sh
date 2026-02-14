@@ -8,12 +8,12 @@
 #   - Domain managed in Route53
 #
 # Usage:
-#   ./setup-https-dns.sh srv2.ddps.cloud mhsong@kookmin.ac.kr
+#   ./setup-https-dns.sh <domain> <email>
 
 set -e
 
-DOMAIN="${1:-srv2.ddps.cloud}"
-EMAIL="${2:-mhsong@kookmin.ac.kr}"
+DOMAIN="${1:?Usage: $0 <domain> <email>}"
+EMAIL="${2:?Usage: $0 <domain> <email>}"
 
 echo "========================================"
 echo "HTTPS Registry Setup (DNS-01 Challenge)"
