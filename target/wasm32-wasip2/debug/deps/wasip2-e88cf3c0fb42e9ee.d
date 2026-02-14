@@ -1,0 +1,10 @@
+/home/khlee/CCGrid/wasm-mcp/target/wasm32-wasip2/debug/deps/wasip2-e88cf3c0fb42e9ee.d: /home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/lib.rs /home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/ext/mod.rs /home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/ext/std.rs /home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/command.rs /home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/imports.rs /home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/proxy.rs
+
+/home/khlee/CCGrid/wasm-mcp/target/wasm32-wasip2/debug/deps/libwasip2-e88cf3c0fb42e9ee.rmeta: /home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/lib.rs /home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/ext/mod.rs /home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/ext/std.rs /home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/command.rs /home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/imports.rs /home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/proxy.rs
+
+/home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/lib.rs:
+/home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/ext/mod.rs:
+/home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/ext/std.rs:
+/home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/command.rs:
+/home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/imports.rs:
+/home/khlee/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasip2-1.0.1+wasi-0.2.4/src/proxy.rs:

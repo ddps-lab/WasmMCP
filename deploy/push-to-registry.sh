@@ -35,13 +35,13 @@ fi
 
 # Image names (local -> remote mapping)
 declare -A IMAGES=(
-    # Custom FastMCP servers
+    # Python MCP servers
     ["edgeagent-mcp-fetch"]="mcp-fetch"
     ["edgeagent-mcp-log-parser"]="mcp-log-parser"
     ["edgeagent-mcp-summarize"]="mcp-summarize"
     ["edgeagent-mcp-data-aggregate"]="mcp-data-aggregate"
     ["edgeagent-mcp-image-resize"]="mcp-image-resize"
-    # Official MCP servers (via mcp-proxy)
+    # WASM MCP servers
     ["edgeagent-mcp-filesystem"]="mcp-filesystem"
     ["edgeagent-mcp-time"]="mcp-time"
     ["edgeagent-mcp-sequentialthinking"]="mcp-sequentialthinking"

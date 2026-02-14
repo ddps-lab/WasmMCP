@@ -1,0 +1,15 @@
+# MCP Summarize Server
+# Text summarization using LLM
+
+FROM edgeagent-mcp-base:latest
+
+# Install additional dependencies (not in base)
+RUN pip install --no-cache-dir \
+    openai>=1.0.0
+
+# Copy server file
+COPY servers/python_server/summarize_server.py /app/
+
+# OPENAI_API_KEY must be provided at runtime
+
+CMD ["python", "summarize_server.py"]

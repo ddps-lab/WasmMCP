@@ -1,0 +1,1 @@
+{"rustc":4758242423518056681,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[894917534355971740,"build_script_build",false,3976015957433939353]],"local":[{"RerunIfChanged":{"output":"wasm32-wasip2/debug/build/ref-cast-4b2ef8a1e2cf8833/output","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}

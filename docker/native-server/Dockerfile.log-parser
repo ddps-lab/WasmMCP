@@ -1,0 +1,11 @@
+# MCP Log Parser Server
+# Parses and analyzes log files
+
+FROM edgeagent-mcp-base:latest
+
+# No additional dependencies needed (all in base)
+
+# Copy server file
+COPY servers/python_server/log_parser_server.py /app/
+
+CMD ["python", "log_parser_server.py"]

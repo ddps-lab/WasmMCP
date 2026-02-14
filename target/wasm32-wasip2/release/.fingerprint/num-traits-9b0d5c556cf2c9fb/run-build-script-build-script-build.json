@@ -1,0 +1,1 @@
+{"rustc":4758242423518056681,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[5157631553186200874,"build_script_build",false,3499368871157217141]],"local":[{"RerunIfChanged":{"output":"wasm32-wasip2/release/build/num-traits-9b0d5c556cf2c9fb/output","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}

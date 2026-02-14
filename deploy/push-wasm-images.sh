@@ -6,7 +6,7 @@ set -e
 
 REGISTRY="${WASM_REGISTRY:?Set WASM_REGISTRY environment variable}"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-WASM_DIR="$SCRIPT_DIR/../wasm_mcp/target/wasm32-wasip2/release"
+WASM_DIR="$SCRIPT_DIR/../target/wasm32-wasip2/release"
 
 # Server name : WASM file mapping
 declare -A servers=(

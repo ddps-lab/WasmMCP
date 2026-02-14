@@ -25,13 +25,13 @@ PROJECT_ROOT="$(dirname "${SCRIPT_DIR}")"
 
 # Image names
 IMAGES=(
-    # Custom FastMCP servers
+    # Python MCP servers
     "edgeagent-mcp-fetch"
     "edgeagent-mcp-log-parser"
     "edgeagent-mcp-summarize"
     "edgeagent-mcp-data-aggregate"
     "edgeagent-mcp-image-resize"
-    # Official MCP servers (via mcp-proxy)
+    # WASM MCP servers
     "edgeagent-mcp-filesystem"
     "edgeagent-mcp-time"
     "edgeagent-mcp-sequentialthinking"
@@ -56,40 +56,40 @@ if [ "${SKIP_BUILD}" != "1" ]; then
     # Build base image first
     echo "  Building base image..."
     docker build -t edgeagent-mcp-base:latest \
-        -f "${PROJECT_ROOT}/docker/mcp-servers/Dockerfile.base" \
+        -f "${PROJECT_ROOT}/docker/native-server/Dockerfile.base" \
         "${PROJECT_ROOT}"
 
-    # Build custom FastMCP servers
-    echo "  Building custom FastMCP servers..."
+    # Build Python MCP servers
+    echo "  Building Python MCP servers..."
     docker build -t edgeagent-mcp-fetch:latest \
-        -f "${PROJECT_ROOT}/docker/mcp-servers/Dockerfile.fetch" \
+        -f "${PROJECT_ROOT}/docker/native-server/Dockerfile.fetch" \
         "${PROJECT_ROOT}"
     docker build -t edgeagent-mcp-log-parser:latest \
-        -f "${PROJECT_ROOT}/docker/mcp-servers/Dockerfile.log-parser" \
+        -f "${PROJECT_ROOT}/docker/native-server/Dockerfile.log-parser" \
         "${PROJECT_ROOT}"
     docker build -t edgeagent-mcp-summarize:latest \
-        -f "${PROJECT_ROOT}/docker/mcp-servers/Dockerfile.summarize" \
+        -f "${PROJECT_ROOT}/docker/native-server/Dockerfile.summarize" \
         "${PROJECT_ROOT}"
     docker build -t edgeagent-mcp-data-aggregate:latest \
-        -f "${PROJECT_ROOT}/docker/mcp-servers/Dockerfile.data-aggregate" \
+        -f "${PROJECT_ROOT}/docker/native-server/Dockerfile.data-aggregate" \
         "${PROJECT_ROOT}"
     docker build -t edgeagent-mcp-image-resize:latest \
-        -f "${PROJECT_ROOT}/docker/mcp-servers/Dockerfile.image-resize" \
+        -f "${PROJECT_ROOT}/docker/native-server/Dockerfile.image-resize" \
         "${PROJECT_ROOT}"
 
-    # Build official MCP servers (via mcp-proxy)
-    echo "  Building official MCP servers..."
+    # Build WASM MCP servers
+    echo "  Building WASM MCP servers..."
     docker build -t edgeagent-mcp-filesystem:latest \
-        -f "${PROJECT_ROOT}/docker/mcp-official/Dockerfile.filesystem" \
+        -f "${PROJECT_ROOT}/docker/wasm-server/Dockerfile.filesystem" \
         "${PROJECT_ROOT}"
     docker build -t edgeagent-mcp-time:latest \
-        -f "${PROJECT_ROOT}/docker/mcp-official/Dockerfile.time" \
+        -f "${PROJECT_ROOT}/docker/wasm-server/Dockerfile.time" \
         "${PROJECT_ROOT}"
     docker build -t edgeagent-mcp-sequentialthinking:latest \
-        -f "${PROJECT_ROOT}/docker/mcp-official/Dockerfile.sequentialthinking" \
+        -f "${PROJECT_ROOT}/docker/wasm-server/Dockerfile.sequential-thinking" \
         "${PROJECT_ROOT}"
     docker build -t edgeagent-mcp-git:latest \
-        -f "${PROJECT_ROOT}/docker/mcp-official/Dockerfile.git" \
+        -f "${PROJECT_ROOT}/docker/wasm-server/Dockerfile.git" \
         "${PROJECT_ROOT}"
 
     echo "  All images built successfully!"

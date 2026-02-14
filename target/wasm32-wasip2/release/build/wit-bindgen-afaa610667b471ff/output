@@ -1,0 +1,2 @@
+cargo:rustc-link-lib=static=wit_bindgen_cabi0_46_0
+cargo:rustc-link-search=native=/home/khlee/CCGrid/wasm-mcp/target/wasm32-wasip2/release/build/wit-bindgen-afaa610667b471ff/out
