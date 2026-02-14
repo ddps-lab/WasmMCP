@@ -50,8 +50,9 @@ This builds all 9 servers in both CLI and HTTP variants:
 wasmtime run ./target/wasm32-wasip2/release/mcp_server_time_cli.wasm
 
 # HTTP mode (serverless)
-wasmtime serve --addr 127.0.0.1:8000 \
-  ./target/wasm32-wasip2/release/mcp_server_time_http.wasm
+wasmtime serve --addr 127.0.0.1:8000 -S cli=y \
+  --dir=/tmp/test \
+  ./target/wasm32-wasip2/release/mcp_server_filesystem_http.wasm
 ```
 
 ## Project Structure
